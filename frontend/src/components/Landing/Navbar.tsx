@@ -49,8 +49,8 @@ const Navbar = () => {
                   <Button onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')} variant={'ghost'} className={cn('px-2 rounded-full')}>{
                         theme === 'dark' ? <Sun /> : <Moon />
                     }</Button>
-                  {/* <Button onClick={() => navigate('/login')} variant={'ghost'}>Login</Button>
-                  <Button onClick={() => navigate('/signup')} className={cn('font-medium')}>Signup</Button> */}
+                  <Button onClick={() => navigate('/login')} variant={'ghost'}>Login</Button>
+                  {/* <Button onClick={() => navigate('/signup')} className={cn('font-medium')}>Signup</Button>  */}
               </div>
           </div>
       </div>
