@@ -153,8 +153,8 @@ export const editWarehouse = async (req: Request, res: Response) => {
             data: {
                 warehouseName: warehouseName,
                 warehouseLocation: warehouseLocation,
-                warehouseRackInfo: warehouseRackInfo || null,
-                warehouseCapacity : warehouseCapacity,
+                warehouseRackInfo: warehouseRackInfo || "",
+                warehouseCapacity : Number(warehouseCapacity) || 0,
                 warehouseStatus : warehouseStatus
             },
             where : {id : Number(id)}
